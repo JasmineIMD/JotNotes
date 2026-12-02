@@ -2,14 +2,12 @@ body {
     margin: 0 auto;
     padding: 3vw;
     max-width: 800px;
-    background-image: url('assets/JotNotesBg.svg');
+    background-image: url('src/JotNotesBg.svg');
     background-size: 15%;
     background-color: rgb(189, 209, 245);
     font-family: "Caveat Brush";
 }
-
 h1 {
-
     color: navy;
     font-size: 2.5em;
     border-bottom: 3px dotted navy;
